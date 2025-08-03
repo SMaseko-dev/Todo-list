@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Todo List</title>
+<script defer src="main.js"></script></head>
+<body>
+  <div id="main">
+    <nav id="sidebar">
+      <p>Todo List</p>
+      <ul>
+        <li><a href="#" id="default-link">Default</a></li>
+        <li><a href="#" id="priorities-link">Priorities</a></li>
+        <li><button type="button" id="addTask-btn">Add Task</button></li>
+      </ul>
+    </nav>
+
+    <div id="main-content">
+      <div id="welcome-bar">
+        <div id="welcome-bar-info">
+          <p>Welcome</p>
+          <p>User</p>
+        </div>
+        <div id="welcome-bar-pic">
+          <img src="" alt="User Image" />
+        </div>
+      </div>
+
+      <div id="card-container"></div>
+
+      <dialog id="input-dialog">
+        <form method="dialog" id="input-form">
+          <h2>Enter or Edit Task</h2>
+          <label>ID (auto)</label>
+          <input type="text" id="taskId-input" readonly />
+          <label>Task Title:</label>
+          <input type="text" id="taskTitle-input" required />
+          <label>Task Description:</label>
+          <input type="text" id="taskDesc-input" required />
+          <label>Due Date:</label>
+          <input type="date" id="taskDate-input" required />
+          <label>Priority</label>
+          <select id="priority-select">
+            <option value="high">High</option>
+            <option value="medium">Medium</option>
+            <option value="low" selected>Low</option>
+          </select>
+          <button type="submit" id="submit-btn">Submit</button>
+          <button type="button" id="closeDialog-btn">Close</button>
+        </form>
+      </dialog>
+    </div>
+  </div>
+
+  <!-- Webpack will inject script automatically in dist/index.html -->
+</body>
+</html>
